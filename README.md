@@ -13,6 +13,15 @@
  - キーボード操作対応: リスト内の科目は Tab でフォーカスでき、Enter で選択可能（マウス不要で操作できます）
 
 ## インストール（開発 / 手元で試す）
+まずリポジトリをクローンまたはダウンロードします。
+
+PowerShell 例:
+
+```powershell
+# PowerShell 例
+git clone https://github.com/Soki0909/subject_semester_sorter
+cd subject_semester_sorter
+```
 
 1. ソースをローカルに配置（既にワークスペース内にある想定）。
 2. Chrome（または Chromium ベースのブラウザ）を開き、拡張機能ページに移動：
