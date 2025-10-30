@@ -1,0 +1,27 @@
+{
+    "manifest_version": 3,
+    "name": "Subject Semester Sorter",
+    "version": "1.0.0",
+    "description": "選択した年度・学期の科目を抽出してページに一覧表示します。金沢工業大学の学生ポータルで使用可能です。",
+    "permissions": [
+        "scripting",
+        "storage",
+        "tabs"
+    ],
+    "host_permissions": [
+        "https://navi.mars.kanazawa-it.ac.jp/portal/student*"
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "https://navi.mars.kanazawa-it.ac.jp/portal/student/KITP00500"
+            ],
+            "js": [
+                "content.js"
+            ]
+        }
+    ],
+    "action": {
+        "default_popup": "popup.html"
+    }
+}

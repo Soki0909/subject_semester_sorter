@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>年度・学期入力</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 15px; /* 少し余白を調整 */
+            background-color: #e8f5e9;
+            width: 200px; /* ポップアップの幅を少し広げる */
+        }
+        div {
+            margin-bottom: 10px; /* 各入力要素の間隔 */
+        }
+        label {
+            display: block; /* ラベルをブロック要素にして改行 */
+            color: #2e7d32;
+            font-weight: bold;
+            margin-bottom: 3px;
+        }
+        input[type="text"], select { /* selectもスタイル対象に */
+            padding: 6px;
+            border-radius: 5px;
+            border: 1px solid #66bb6a;
+            background-color: #ffffff;
+            width: calc(100% - 14px); /* paddingとborderを考慮した幅 */
+            box-sizing: border-box; /* paddingとborderをwidth/heightに含める */
+        }
+        button {
+            background-color: #388e3c;
+            color: white;
+            border: none;
+            padding: 8px 12px; /* 少し大きめに */
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+            width: 100%; /* ボタン幅を100%に */
+        }
+        button:hover {
+            background-color: #2c6e28;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <label for="nendoInput">表示する年度:</label>
+        <input type="text" id="nendoInput" placeholder="例: 2025" />
+    </div>
+
+    <div>
+        <label for="gakkiSelect">表示する学期:</label>
+        <select id="gakkiSelect">
+            <option value="前学期">前学期</option>
+            <option value="後学期">後学期</option>
+            </select>
+    </div>
+
+    <button id="saveAndCloseButton">設定を保存して閉じる</button>
+
+    <script src="popup.js"></script>
+</body>
+</html>
