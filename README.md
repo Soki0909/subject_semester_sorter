@@ -45,6 +45,10 @@ cd subject_semester_sorter
 
 （補足）`content.js` はページ DOM から必要な情報を取得してメッセージをポップアップに送る役割を果たします。`popup.js` はポップアップの UI を制御し、ユーザーの選択に応じて `content.js` にメッセージを送信します。
 
+### スクリーンショット
+
+![UI イメージ](UI_image.png)
+
 ## 主要ファイル構成
 
 - `manifest.json` — 拡張の設定（権限、content_scripts、action など）
